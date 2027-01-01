@@ -28,6 +28,7 @@ const tools = [
 { name:"Frank AI", category:"chat", link:"https://franks.ai", tags:["assistant","chat"], description:"AI assistant for search, writing, and Q&A." },
 { name:"Ask AI", category:"chat", link:"https://askaichat.app", tags:["chat","assistant"], description:"Simple AI chat assistant for everyday questions." },
 { name:"Elicit", category:"chat", link:"https://elicit.org", tags:["research","search"], description:"AI research assistant for finding academic papers." },
+{ name:"Altworthy MCP", category:"chat", link:"https://altworthy.com/agents", tags:["search","software","alternatives","mcp"], description:"Find alternatives to Big Tech apps in an AI assistant and compare prices and ownership with dated sources." },
 { name:"DeepSeek Chat", category:"chat", link:"https://chat.deepseek.com", tags:["chat","reasoning"], description:"Powerful open AI chat with strong reasoning." },
 { name:"Qwen Chat", category:"chat", link:"https://chat.qwen.ai", tags:["chat","llm"], description:"Alibaba’s advanced AI chat assistant." },
 { name:"Groq Chat", category:"chat", link:"https://groq.com", tags:["chat","fast"], description:"Ultra-fast AI chat using Groq hardware." },
